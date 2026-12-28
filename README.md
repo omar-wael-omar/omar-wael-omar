@@ -1,16 +1,20 @@
-## Hi there 👋
+# Omar Wael Omar
 
-<!--
-**omarwael-14go/omarwael-14go** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+First-year Computer Science student (Software Industry & Multimedia) at Alexandria University, and an aspiring game developer.
 
-Here are some ideas to get you started:
+- 🎮 Building a story-mode, open-world game in Unreal Engine inspired by Alexandria
+- 💻 Programming in Java, C and C++
+- 🎨 Design with Photoshop and AI tools
+- 🌱 Currently in my first semester, learning game development with Blueprints and C++
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured project
+
+**[Math 1 Question Bank](https://math-1-question-bank.vercel.app)** — a practice site with all 344 Mathematics (I) questions from my course, a smart board to solve on, step-by-step solutions, and a video explanation for every question. [Source code](https://github.com/omarwael-14go/math-1-question-bank)
+
+### Tech
+
+`Java` `C` `C++` `Unreal Engine` `Photoshop`
+
+### Connect
+
+[LinkedIn](https://www.linkedin.com/in/omar-wael-934a33336/)
