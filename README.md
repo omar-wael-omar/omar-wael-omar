@@ -9,7 +9,7 @@ First-year Computer Science student (Software Industry & Multimedia) at Alexandr
 
 ### Featured project
 
-**[Math 1 Question Bank](https://math-1-question-bank.vercel.app)** — a practice site with all 344 Mathematics (I) questions from my course, a smart board to solve on, step-by-step solutions, and a video explanation for every question. [Source code](https://github.com/omarwael-14go/math-1-question-bank)
+**[Math 1 Question Bank](https://math-1-question-bank.vercel.app)** — a practice site with all 344 Mathematics (I) questions from my course, a smart board to solve on, step-by-step solutions, and a video explanation for every question. [Source code](https://github.com/omar-wael-omar/math-1-question-bank)
 
 ### Tech
 
